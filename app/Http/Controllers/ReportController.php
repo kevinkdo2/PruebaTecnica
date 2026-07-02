@@ -54,7 +54,7 @@ class ReportController extends Controller
             }
 
             // 4. Renderizar y descargar el PDF con DomPDF
-            $pdf = PDF::loadView('reports.monthly_pdf', [
+            $pdf = PDF::loadView('reports.monthly', [
                 'reportData' => $reportData,
                 'grandTotalQuantity' => $grandTotalQuantity,
                 'grandTotalRevenue' => $grandTotalRevenue,
