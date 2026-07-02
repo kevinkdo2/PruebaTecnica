@@ -105,6 +105,7 @@ $(document).ready(function() {
             url: url,
             type: method,
             data: $(this).serialize(),
+            dataType: '----',
             success: function(response) {
                 if(response.success) {
                     closeFormModal();
